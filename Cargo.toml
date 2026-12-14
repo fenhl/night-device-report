@@ -1,9 +1,9 @@
 [package]
 name = "night-device-report"
-version = "14.1.2"
+version = "14.1.3"
 authors = ["Fenhl <fenhl@fenhl.net>"]
 edition = "2024"
-rust-version = "1.95" # nixpkgs stable
+rust-version = "1.99" # nixpkgs stable
 
 [lints.rust]
 rust_2018_idioms = "deny"
@@ -30,12 +30,12 @@ clap = { version = "4", features = ["derive"] }
 gethostname = "1"
 gix-error = "0.5"
 gix-hash = { version = "0.29", features = ["serde", "sha1"] }
-itertools = { version = "0.15", optional = true }
+itertools = { version = "0.16", optional = true }
 lazy-regex = "3"
 mimalloc = "0.1"
 os_info = "3"
-reqwest = { version = "0.13", default-features = false, features = ["charset", "gzip", "hickory-dns", "http2", "json", "rustls-no-provider", "system-proxy", "zstd"] }
-rustls = { version = "0.23", default-features = false, features = ["ring"] }
+reqwest = { version = "0.13", default-features = false, features = ["charset", "gzip", "hickory-dns", "http2", "json", "rustls", "system-proxy", "zstd"] }
+rustls = "0.23"
 semver = { version = "1", features = ["serde"] }
 serde = { version = "1", features = ["derive"] }
 systemstat = { version = "0.2", optional = true }

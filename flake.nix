@@ -22,6 +22,7 @@
             pname = "night-device-report";
             src = ./.;
             buildInputs = with pkgs; [
+                aws-lc
                 zstd
             ];
             cargoLock = {
