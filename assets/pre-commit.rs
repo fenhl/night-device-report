@@ -16,7 +16,6 @@ warnings = "deny"
 
 [dependencies]
 clap = { version = "4", features = ["derive"] }
-itertools = "0.16"
 lazy-regex = "3"
 semver = { version = "1", features = ["serde"] }
 serde = { version = "1", features = ["derive"] }

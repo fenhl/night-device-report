@@ -39,6 +39,7 @@ struct Args {
 
 #[wheel::main]
 async fn main(args: Args) -> Result<(), Error> {
+    if !args.quiet { println!("starting night-device-report version {}", env!("CARGO_PKG_VERSION")) }
     let _ = rustls::crypto::aws_lc_rs::default_provider().install_default();
     let config = Config::load().await?;
     let client = reqwest::Client::builder()
