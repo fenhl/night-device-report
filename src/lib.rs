@@ -83,6 +83,7 @@ pub enum Error {
     #[error(transparent)] Io(#[from] wheel::io::Error),
     #[cfg(unix)] #[error(transparent)] #[is_network_error = false] NixosNeedsReboot(#[from] nixos_needsreboot::Error),
     #[error(transparent)] #[is_network_error = false] ParseInt(#[from] std::num::ParseIntError),
+    #[error(transparent)] Process(#[from] wheel::process::Error),
     #[error(transparent)] Reqwest(#[from] reqwest::Error),
     #[error(transparent)] #[is_network_error = false] TryFromInt(#[from] std::num::TryFromIntError),
     #[error(transparent)] #[is_network_error = false] Utf8(#[from] std::string::FromUtf8Error),
